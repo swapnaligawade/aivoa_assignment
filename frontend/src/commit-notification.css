@@ -1,0 +1,15 @@
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 10;
+  max-width: 520px;
+  margin: 0;
+  padding: 14px 18px;
+  background: #e8f8ed;
+  border: 1px solid #7ccf98;
+  border-radius: 7px;
+  color: #116b34;
+  font-weight: 600;
+  box-shadow: 0 8px 24px #1c253426;
+}

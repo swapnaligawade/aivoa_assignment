@@ -1,0 +1,23 @@
+.saved-record {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid #9dc8f1;
+  border-radius: 8px;
+  background: #f4faff;
+}
+
+.saved-record h3 {
+  margin: 0 0 8px;
+  color: #225f95;
+  font-size: 13px;
+}
+
+.saved-record p { margin: 0 0 14px; color: #465466; }
+.saved-record p span { margin: 0 8px; color: #86a5c2; }
+.saved-record-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.saved-record-grid div { min-height: 48px; color: #25384b; font-weight: 600; }
+.saved-record-grid small { display: block; margin-bottom: 4px; color: #74889d; font-weight: 500; }
+
+@media (max-width: 760px) {
+  .saved-record-grid { grid-template-columns: 1fr 1fr; }
+}
